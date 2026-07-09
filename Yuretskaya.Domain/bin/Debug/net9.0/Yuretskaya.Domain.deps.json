@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Yuretskaya.Domain/1.0.0": {
+        "runtime": {
+          "Yuretskaya.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Yuretskaya.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

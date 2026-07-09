@@ -1,0 +1,11 @@
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\bin\Debug\net9.0\Yuretskaya.Domain.deps.json
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\bin\Debug\net9.0\Yuretskaya.Domain.dll
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\bin\Debug\net9.0\Yuretskaya.Domain.pdb
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\Yuretskaya.Domain.GeneratedMSBuildEditorConfig.editorconfig
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\Yuretskaya.Domain.AssemblyInfoInputs.cache
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\Yuretskaya.Domain.AssemblyInfo.cs
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\Yuretskaya.Domain.csproj.CoreCompileInputs.cache
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\Yuretskaya.Domain.dll
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\refint\Yuretskaya.Domain.dll
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\Yuretskaya.Domain.pdb
+Z:\#study\Mari\task2\src\Yuretskaya.Domain\obj\Debug\net9.0\ref\Yuretskaya.Domain.dll

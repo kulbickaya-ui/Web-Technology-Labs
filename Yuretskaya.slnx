@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Yuretskaya.API/Yuretskaya.API.csproj" />
+  <Project Path="Yuretskaya.Blazor/Yuretskaya.Blazor.csproj" />
+  <Project Path="Yuretskaya.Domain/Yuretskaya.Domain.csproj" />
+  <Project Path="Yuretskaya.UI/Yuretskaya.UI.csproj" />
+</Solution>
